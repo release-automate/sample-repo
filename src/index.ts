@@ -55,6 +55,13 @@ app.post('/send-otp', (req, res) => {
   res.status(201).json(response);
 });
 
+app.post('/verify-otp', (req, res) => {
+  const response = {
+    message: "OTP Verified successfully"
+  };
+  res.status(201).json(response);
+});
+
 app.get('/mfa', (req, res) => {
   const response = [{
     type: "email",
